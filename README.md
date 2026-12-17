@@ -1,6 +1,6 @@
 
-<h1 align="center">Hi 👋, I'm Fedrick</h1>
-<h3 align="center">Frontend Developer</h3>
+<h1 align="center">Hi 👋, I'm Alvarez</h1>
+<h3 align="center">Vibe Coder Developer 😅</h3>
 
 <p align="center">
   Passionate about building clean and modern web applications.
@@ -28,4 +28,4 @@
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/fedrickfigoalvarez
